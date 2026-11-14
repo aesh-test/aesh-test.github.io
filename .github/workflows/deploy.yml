@@ -23,7 +23,7 @@ jobs:
       - name: Extract website
         run: |
           mkdir -p _site
-          unzip -q AESH_TEST.zip -d _site
+         unzip -q AESH-TEST.zip -d _site
           test -f _site/index.html
 
       - uses: actions/configure-pages@v5
